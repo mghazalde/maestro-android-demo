@@ -22,19 +22,27 @@ tags: [checkout, e2e]
 - tapOn:
     id: "fullNameET"
 - inputText: Rebecca Winter
+- hideKeyboard
 - tapOn:
     id: "address1ET"
 - inputText: Mandorley 112
+- hideKeyboard
+- waitForAnimationToEnd
+- scrollUntilVisible:
+    element:
+      id: "cityET"
 - tapOn:
     id: "cityET"
 - inputText: Truro
 - hideKeyboard
+- waitForAnimationToEnd
 - scrollUntilVisible:
     element:
       id: "zipET"
 - tapOn:
     id: "zipET"
 - inputText: "89750"
+- hideKeyboard
 - tapOn:
     id: "countryET"
 - inputText: United Kingdom
