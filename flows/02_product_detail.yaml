@@ -3,7 +3,9 @@ name: TC02 Product detail opens from catalog
 tags: [smoke, catalog]
 ---
 - runFlow: ../subflows/launch.yaml
-- tapOn: "Sauce Labs Backpack"
+- tapOn:
+    id: "productIV"
+    index: 0
 - assertVisible:
     id: "productTV"
     text: "Sauce Labs Backpack"

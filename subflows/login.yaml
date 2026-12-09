@@ -1,7 +1,5 @@
 appId: com.saucelabs.mydemoapp.android
-env:
-  USERNAME: bod@example.com
-  PASSWORD: "10203040"
+# Expects USERNAME and PASSWORD to be passed in with `env:` by the caller.
 ---
 - runFlow: open-login.yaml
 - tapOn:

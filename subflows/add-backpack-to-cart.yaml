@@ -1,6 +1,12 @@
 appId: com.saucelabs.mydemoapp.android
 ---
-- tapOn: "Sauce Labs Backpack"
+# The first catalog item is the Sauce Labs Backpack; the product card opens from its image.
+- tapOn:
+    id: "productIV"
+    index: 0
+- assertVisible:
+    id: "productTV"
+    text: "Sauce Labs Backpack"
 - assertVisible:
     id: "cartBt"
 - tapOn:

@@ -3,7 +3,11 @@ name: TC03 Login with valid credentials
 tags: [login]
 ---
 - runFlow: ../subflows/launch.yaml
-- runFlow: ../subflows/login.yaml
+- runFlow:
+    file: ../subflows/login.yaml
+    env:
+      USERNAME: bod@example.com
+      PASSWORD: "10203040"
 - assertVisible:
     id: "productRV"
 - tapOn:
