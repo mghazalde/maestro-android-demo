@@ -1,0 +1,10 @@
+appId: com.saucelabs.mydemoapp.android
+name: TC07 Add a product to the cart
+tags: [cart]
+---
+- runFlow: ../subflows/launch.yaml
+- runFlow: ../subflows/add-backpack-to-cart.yaml
+- tapOn:
+    id: "cartRL"
+- assertVisible: "My Cart"
+- assertVisible: "Sauce Labs Backpack"

@@ -1,0 +1,7 @@
+appId: com.saucelabs.mydemoapp.android
+---
+- tapOn: "Sauce Labs Backpack"
+- assertVisible:
+    id: "cartBt"
+- tapOn:
+    id: "cartBt"

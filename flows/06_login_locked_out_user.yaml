@@ -1,0 +1,11 @@
+appId: com.saucelabs.mydemoapp.android
+name: TC06 Locked out user cannot log in
+tags: [login, negative]
+---
+- runFlow: ../subflows/launch.yaml
+- runFlow:
+    file: ../subflows/login.yaml
+    env:
+      USERNAME: alice@example.com
+      PASSWORD: "10203040"
+- assertVisible: "Sorry this user has been locked out."

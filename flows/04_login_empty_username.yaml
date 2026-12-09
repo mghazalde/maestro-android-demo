@@ -1,0 +1,9 @@
+appId: com.saucelabs.mydemoapp.android
+name: TC04 Login without username shows an error
+tags: [login, negative]
+---
+- runFlow: ../subflows/launch.yaml
+- runFlow: ../subflows/open-login.yaml
+- tapOn:
+    id: "loginBtn"
+- assertVisible: "Username is required"

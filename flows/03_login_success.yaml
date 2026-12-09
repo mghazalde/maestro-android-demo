@@ -1,0 +1,11 @@
+appId: com.saucelabs.mydemoapp.android
+name: TC03 Login with valid credentials
+tags: [login]
+---
+- runFlow: ../subflows/launch.yaml
+- runFlow: ../subflows/login.yaml
+- assertVisible:
+    id: "productRV"
+- tapOn:
+    id: "menuIV"
+- assertVisible: "Log Out"

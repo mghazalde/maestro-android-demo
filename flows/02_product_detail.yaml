@@ -1,0 +1,11 @@
+appId: com.saucelabs.mydemoapp.android
+name: TC02 Product detail opens from catalog
+tags: [smoke, catalog]
+---
+- runFlow: ../subflows/launch.yaml
+- tapOn: "Sauce Labs Backpack"
+- assertVisible:
+    id: "productTV"
+    text: "Sauce Labs Backpack"
+- assertVisible:
+    id: "cartBt"

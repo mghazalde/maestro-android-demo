@@ -1,0 +1,4 @@
+apps/
+reports/
+*.log
+.DS_Store

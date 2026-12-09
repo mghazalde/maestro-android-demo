@@ -1,0 +1,8 @@
+appId: com.saucelabs.mydemoapp.android
+name: TC01 Catalog lists products
+tags: [smoke, catalog]
+---
+- runFlow: ../subflows/launch.yaml
+- assertVisible:
+    id: "productRV"
+- assertVisible: "Sauce Labs Backpack"
